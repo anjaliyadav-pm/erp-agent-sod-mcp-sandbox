@@ -1,0 +1,23 @@
+{
+  "name": "ERP-Ops-Governance-Agent",
+  "version": "1.0.0",
+  "protocol": "A2A-0.2 + MCP-Tool-Boundary",
+  "owner": "Anjali Yadav (Synthetic Reference Lab)",
+  "capabilities": {
+    "tier_1_read": [
+      "query_sac_kpi",
+      "get_invoice_status",
+      "check_ewm_stock"
+    ],
+    "tier_2_draft": [
+      "draft_purchase_order",
+      "draft_journal_entry"
+    ],
+    "tier_3_restricted": [
+      "create_vendor_master",
+      "execute_payment_run",
+      "change_vendor_iban"
+    ]
+  },
+  "audit_logging": "SHA-256 hash-chained immutable ledger (EU AI Act Art. 12)"
+}

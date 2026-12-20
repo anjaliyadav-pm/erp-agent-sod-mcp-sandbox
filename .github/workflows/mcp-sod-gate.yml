@@ -1,0 +1,12 @@
+name: MCP & SoD Governance Gate
+on: [push, pull_request]
+jobs:
+  sod-gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Run MCP & SoD Policy Tests
+        run: python3 tests/test_sod_policy.py
